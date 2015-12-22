@@ -10,7 +10,8 @@ _**3 THINGS THAT WENT RIGHT**_
 * The initial concept was one that excited us and reminded us to keep things simple and fun as the project got more complicated.
 * The scope that we chose to take on was a good fit for the time and resources we had. It provided a challenge without being large enough to be overwhelming.
 
-_**3 THINGS THAT WENT WRONG **_
+
+_**3 THINGS THAT WENT WRONG**_
 * Source control was a giant problem during production. We often times were confused or unsure about whether or not we were going to destroy our game by accident.
 * We had an overabundance of defunct scenes in the unity project that would often lead to accidental work in the wrong scene that could cause issues or delays.
 * Sometimes communication between team members wasn’t as eager or easy as it should have been, and while we worked through it, better communication could have helped our game even more.
